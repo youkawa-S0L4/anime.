@@ -1,0 +1,11 @@
+{
+  "name": "Tủ Anime",
+  "short_name": "Tủ Anime",
+  "lang": "ja",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10111a",
+  "theme_color": "#10111a",
+  "description": "日本アニメの作品情報と視聴先を整理するライブラリ",
+  "icons": []
+}
